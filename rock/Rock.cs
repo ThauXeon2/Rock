@@ -18,7 +18,7 @@ namespace rock
         public void Cut(double weight)
         {
             Weight =Weight - weight;
-            Console.WriteLine($"Az új súlya a kőnek: {Weight}");
+            Console.WriteLine($"\nAz új súlya a kőnek: {Weight}");
         }
     }
 }
